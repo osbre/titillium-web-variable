@@ -1,0 +1,21 @@
+# Attach the built fonts to every published release under a fixed name,
+# so /releases/latest/download/TitilliumWebVariable.zip always resolves.
+name: Release assets
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: zip -r TitilliumWebVariable.zip fonts OFL.txt README.md
+      - run: gh release upload "$TAG" TitilliumWebVariable.zip --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}

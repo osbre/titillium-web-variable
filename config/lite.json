@@ -1,0 +1,77 @@
+{
+  "version": 3,
+  "id": "titilliumwebvariablelite",
+  "family": {
+    "name": "Titillium Web Variable Lite",
+    "version": "1.002",
+    "vendor": "NONE",
+    "designer": "Accademia di Belle Arti di Urbino",
+    "designerUrl": "http://www.campivisivi.net/titillium/",
+    "vendorUrl": "http://www.campivisivi.net/titillium/"
+  },
+  "axes": [
+    {
+      "tag": "wght",
+      "name": "Weight",
+      "minimum": 400,
+      "default": 400,
+      "maximum": 600,
+      "namedInstances": {
+        "400": "Regular",
+        "600": "SemiBold"
+      }
+    }
+  ],
+  "styles": {
+    "roman": {
+      "italic": false,
+      "source": "build/titilliumwebvariablelite/titilliumwebvariablelite.glyphs",
+      "output": "build/titilliumwebvariablelite/titilliumwebvariablelite-vf.ttf",
+      "donors": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "path": "fixed/TitilliumWeb-Regular.otf",
+          "location": {
+            "wght": 400
+          }
+        },
+        {
+          "id": "semibold",
+          "name": "SemiBold",
+          "path": "fixed/TitilliumWeb-SemiBold.otf",
+          "location": {
+            "wght": 600
+          }
+        }
+      ],
+      "masters": [
+        {
+          "name": "Regular",
+          "donorId": "regular",
+          "location": {
+            "wght": 400
+          },
+          "default": true
+        },
+        {
+          "name": "SemiBold",
+          "donorId": "semibold",
+          "location": {
+            "wght": 600
+          }
+        }
+      ]
+    }
+  },
+  "output": {
+    "dir": "build/titilliumwebvariablelite",
+    "releaseDir": "build/titilliumwebvariablelite/release",
+    "formats": [
+      "ttf"
+    ]
+  },
+  "normalize": {
+    "heights": false
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "version": 3,
+  "id": "titilliumwebvariable",
+  "family": {
+    "name": "Titillium Web Variable",
+    "version": "1.002",
+    "vendor": "NONE",
+    "designer": "Accademia di Belle Arti di Urbino",
+    "designerUrl": "http://www.campivisivi.net/titillium/",
+    "vendorUrl": "http://www.campivisivi.net/titillium/"
+  },
+  "axes": [
+    {
+      "tag": "wght",
+      "name": "Weight",
+      "minimum": 200,
+      "default": 400,
+      "maximum": 900,
+      "namedInstances": {
+        "200": "ExtraLight",
+        "300": "Light",
+        "400": "Regular",
+        "600": "SemiBold",
+        "700": "Bold",
+        "900": "Black"
+      }
+    }
+  ],
+  "styles": {
+    "roman": {
+      "italic": false,
+      "source": "build/titilliumwebvariable/titilliumwebvariable.glyphs",
+      "output": "build/titilliumwebvariable/titilliumwebvariable-vf.ttf",
+      "donors": [
+        {
+          "id": "extralight",
+          "name": "ExtraLight",
+          "path": "fixed/TitilliumWeb-ExtraLight.otf",
+          "location": {
+            "wght": 200
+          }
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "path": "fixed/TitilliumWeb-Regular.otf",
+          "location": {
+            "wght": 400
+          }
+        },
+        {
+          "id": "semibold",
+          "name": "SemiBold",
+          "path": "fixed/TitilliumWeb-SemiBold.otf",
+          "location": {
+            "wght": 600
+          }
+        },
+        {
+          "id": "bold",
+          "name": "Bold",
+          "path": "fixed/TitilliumWeb-Bold.otf",
+          "location": {
+            "wght": 700
+          }
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "path": "fixed/TitilliumWeb-Black.otf",
+          "location": {
+            "wght": 900
+          }
+        }
+      ],
+      "masters": [
+        {
+          "name": "ExtraLight",
+          "donorId": "extralight",
+          "location": {
+            "wght": 200
+          }
+        },
+        {
+          "name": "Regular",
+          "donorId": "regular",
+          "location": {
+            "wght": 400
+          },
+          "default": true
+        },
+        {
+          "name": "SemiBold",
+          "donorId": "semibold",
+          "location": {
+            "wght": 600
+          }
+        },
+        {
+          "name": "Bold",
+          "donorId": "bold",
+          "location": {
+            "wght": 700
+          }
+        },
+        {
+          "name": "Black",
+          "donorId": "black",
+          "location": {
+            "wght": 900
+          }
+        }
+      ]
+    }
+  },
+  "output": {
+    "dir": "build/titilliumwebvariable",
+    "releaseDir": "build/titilliumwebvariable/release",
+    "formats": [
+      "ttf"
+    ]
+  },
+  "normalize": {
+    "heights": false
+  }
+}
